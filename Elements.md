@@ -4,7 +4,7 @@ To add custom elements to FancyMenu, register an [`ElementBuilder`](https://gith
 
 To be able to customize the custom element type in the layout editor, you will also need to make a subclass of [`AbstractEditorElement`](https://github.com/Keksuccino/FancyMenu/blob/v3-1.20.6/common/src/main/java/de/keksuccino/fancymenu/customization/element/editor/AbstractEditorElement.java).
 
-## Examples
+# Examples
 
 An example for a simple element is the [`ImageElement`](https://github.com/Keksuccino/FancyMenu/tree/v3-1.20.6/common/src/main/java/de/keksuccino/fancymenu/customization/element/elements/image).
 
