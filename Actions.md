@@ -1,6 +1,6 @@
 To add custom actions to FancyMenu, just add an [`Action`](https://github.com/Keksuccino/FancyMenu/blob/v3-1.20.6/common/src/main/java/de/keksuccino/fancymenu/customization/action/Action.java) subclass to the [`ActionRegistry`](https://github.com/Keksuccino/FancyMenu/blob/v3-1.20.6/common/src/main/java/de/keksuccino/fancymenu/customization/action/ActionRegistry.java) on mod init!
 
-## Action Types
+# Action Types
 
 There are two types of actions.
 
