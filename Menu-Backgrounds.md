@@ -2,4 +2,6 @@ To add custom menu background types to FancyMenu, you need to register a [`MenuB
 
 [`MenuBackgroundBuilder`](https://github.com/Keksuccino/FancyMenu/blob/v3-1.20.6/common/src/main/java/de/keksuccino/fancymenu/customization/background/MenuBackgroundBuilder.java)s also need a [`MenuBackground`](https://github.com/Keksuccino/FancyMenu/blob/v3-1.20.6/common/src/main/java/de/keksuccino/fancymenu/customization/background/MenuBackground.java) subclass to work. This is the actual background instance that handles rendering.
 
+# Examples
+
 Examples for menu backgrounds are the [`ImageMenuBackground`](https://github.com/Keksuccino/FancyMenu/tree/v3-1.20.6/common/src/main/java/de/keksuccino/fancymenu/customization/background/backgrounds/image) and the [`SlideshowMenuBackground`](https://github.com/Keksuccino/FancyMenu/tree/v3-1.20.6/common/src/main/java/de/keksuccino/fancymenu/customization/background/backgrounds/slideshow).
